@@ -6,7 +6,9 @@ An *aedile* was the Roman official in charge of a city's buildings, markets, wat
 
 Aedile is a free fan project inspired by Caesar III (1998), rebuilt from scratch in full 3D with a camera you can turn and zoom. It is in beta: playable, with rough edges.
 
-**[Download the latest release](https://github.com/dinadur/aedile-game/releases/latest)** for Mac or Windows.
+**[Play it in your browser](https://aedilegame.app)** with nothing to install, or **[download the latest release](https://github.com/dinadur/aedile-game/releases/latest)** for Mac or Windows.
+
+The browser version needs a recent desktop browser with WebGPU, such as Chrome or Edge, and its first load is a large download. The Mac and Windows versions look their best and run faster.
 
 ![A growing Roman town in Aedile](screenshots/city.jpg)
 
